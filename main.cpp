@@ -8,6 +8,8 @@ int main(int argc, char *argv[])
     排序功能
     添加删除功能
     添加展示功能
+    添加增加功能
+    添加测试功能    
 
     tree.setModel(&model);
     list.setModel(&model);
