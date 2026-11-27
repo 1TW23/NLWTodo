@@ -9,7 +9,10 @@ int main(int argc, char *argv[])
     添加删除功能
     添加展示功能
     添加增加功能
-    添加测试功能    
+    添加测试功能 
+    
+   添加导出功能
+ 
 
     tree.setModel(&model);
     list.setModel(&model);
