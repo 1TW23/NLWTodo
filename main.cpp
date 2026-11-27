@@ -7,6 +7,7 @@ int main(int argc, char *argv[])
     假装添加了功能
     排序功能
     添加删除功能
+    添加增加功能
 
     tree.setModel(&model);
     list.setModel(&model);
