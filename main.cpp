@@ -4,11 +4,7 @@
 
 int main(int argc, char *argv[])
 {
-    QApplication a(argc, argv);
-    QFileSystemModel model;
-    QTreeView tree;
-    QListView list;
-    QTableView table;
+    假装添加了功能
 
     model.setRootPath("c:/");
 
