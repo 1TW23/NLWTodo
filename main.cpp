@@ -5,8 +5,7 @@
 int main(int argc, char *argv[])
 {
     假装添加了功能
-
-    model.setRootPath("c:/");
+    排序功能
 
     tree.setModel(&model);
     list.setModel(&model);
