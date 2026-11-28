@@ -14,6 +14,7 @@ int main(int argc, char *argv[])
     
    添加导出功能
    添加导出逻辑
+   github上传功能
 
     tree.setModel(&model);
     list.setModel(&model);
